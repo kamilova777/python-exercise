@@ -27,7 +27,10 @@ print(" ")
 # Birinchi xarfini katta bilan
 print(yashash_manzil.get("kocha").title())
 
+# 3-masala
 
-
-
+print(" ")
+for kalit,qiymat in yashash_manzil.items():
+   print(f"{kalit.title()} : {qiymat.title()}")
+   
 
